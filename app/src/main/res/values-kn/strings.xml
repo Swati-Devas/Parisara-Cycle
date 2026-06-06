@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ತೊಗಲು-ಗೊಂಬೆ</string>
+    <string name="app_tagline">ಛಾಯಾ ಕಲೆಯ ಡಿಜಿಟಲ್ ಸಂಗಾತಿ</string>
+
+    <string name="tab_live_assist">ನೇರ ಸಹಾಯ</string>
+    <string name="tab_gallery">ಗೊಂಬೆ ಗ್ಯಾಲರಿ</string>
+    <string name="tab_artist">ಕಲಾವಿದ ಸಂಪರ್ಕ</string>
+    <string name="tab_history">ಇತಿಹಾಸ ಫೀಡ್</string>
+
+    <string name="splash_subtitle">ತೊಗಲು ಗೊಂಬೆಯಾಟ — ಕರ್ನಾಟಕದ ಪ್ರಾಚೀನ ಛಾಯಾ ಕಲೆ</string>
+    <string name="splash_loading">ರಂಗ ಸಜ್ಜುಗೊಳಿಸಲಾಗುತ್ತಿದೆ…</string>
+
+    <string name="live_assist_title">ನೇರ ಸಹಾಯ</string>
+    <string name="select_play">ನಾಟಕ ಆಯ್ಕೆ ಮಾಡಿ</string>
+    <string name="scene_label">ದೃಶ್ಯ</string>
+    <string name="next_scene">ಮುಂದಿನ ದೃಶ್ಯ</string>
+    <string name="prev_scene">ಹಿಂದಿನ ದೃಶ್ಯ</string>
+    <string name="summary_en">ಸಾರಾಂಶ (ಇಂಗ್ಲಿಷ್)</string>
+    <string name="summary_kn">ಸಾರಾಂಶ (ಕನ್ನಡ)</string>
+    <string name="play_ramayana">ರಾಮಾಯಣ</string>
+    <string name="play_mahabharata">ಮಹಾಭಾರತ</string>
+    <string name="play_vishnu_purana">ವಿಷ್ಣು ಪುರಾಣ</string>
+
+    <string name="gallery_title">ಗೊಂಬೆ ಗ್ಯಾಲರಿ</string>
+    <string name="symbolism">ಸಂಕೇತ ಮತ್ತು ಶಕ್ತಿಗಳು</string>
+    <string name="play_audio">ಹೆಸರು ಕೇಳಿ</string>
+    <string name="zoom_hint">ಹೆಚ್ಚು ನೋಡಲು ಪಿಂಚ್ ಮಾಡಿ</string>
+
+    <string name="artist_title">ಕಲಾವಿದ ಸಂಪರ್ಕ</string>
+    <string name="book_workshop">ಕಾರ್ಯಾಗಾರ ಬುಕ್ ಮಾಡಿ</string>
+    <string name="buy_puppets">ಗೊಂಬೆ ಖರೀದಿ ಮಾಡಿ</string>
+    <string name="contact_artist">ಕಲಾವಿದರನ್ನು ಸಂಪರ್ಕಿಸಿ</string>
+    <string name="workshop_form_title">ಕಾರ್ಯಾಗಾರ ನೋಂದಣಿ</string>
+    <string name="field_name">ನಿಮ್ಮ ಹೆಸರು</string>
+    <string name="field_email">ಇಮೇಲ್ ವಿಳಾಸ</string>
+    <string name="field_phone">ಫೋನ್ ಸಂಖ್ಯೆ</string>
+    <string name="field_date">ಆದ್ಯತೆಯ ದಿನಾಂಕ (DD/MM/YYYY)</string>
+    <string name="submit_booking">ಬುಕಿಂಗ್ ದೃಢಪಡಿಸಿ</string>
+    <string name="booking_success">ಬುಕಿಂಗ್ ದೃಢಪಟ್ಟಿದೆ! ನಾವು ಶೀಘ್ರದಲ್ಲೇ ಸಂಪರ್ಕಿಸುತ್ತೇವೆ.</string>
+    <string name="add_to_cart">ಕಾರ್ಟ್‌ಗೆ ಸೇರಿಸಿ</string>
+    <string name="cart_title">ನಿಮ್ಮ ಕಾರ್ಟ್</string>
+    <string name="checkout">ಪಾವತಿ ಮಾಡಿ</string>
+    <string name="order_placed_title">ಆದೇಶ ದೃಢಪಟ್ಟಿದೆ!</string>
+    <string name="order_placed_msg">ಕಲೆಗೆ ನಿಮ್ಮ ಬೆಂಬಲಕ್ಕೆ ಧನ್ಯವಾದ. ನಿಮ್ಮ ಗೊಂಬೆಗಳು 7–10 ದಿನಗಳಲ್ಲಿ ರವಾನೆಯಾಗುತ್ತವೆ.</string>
+    <string name="total">ಒಟ್ಟು</string>
+    <string name="empty_cart">ಕಾರ್ಟ್ ಖಾಲಿ ಇದೆ.</string>
+    <string name="view_cart">ಕಾರ್ಟ್ ನೋಡಿ</string>
+    <string name="artist_email">artist@togalu-gombe.com</string>
+    <string name="contact_artist_subject">ವಿಚಾರಣೆ – ತೊಗಲು ಗೊಂಬೆಯಾಟ</string>
+
+    <string name="history_title">ಇತಿಹಾಸ ಫೀಡ್</string>
+    <string name="tap_to_fullscreen">ಪೂರ್ಣ ಪರದೆಯಲ್ಲಿ ನೋಡಲು ತಟ್ಟಿ</string>
+
+    <string name="back">ಹಿಂದೆ</string>
+    <string name="mute">ಸಂಗೀತ ಮ್ಯೂಟ್</string>
+    <string name="unmute">ಸಂಗೀತ ಆನ್</string>
+    <string name="language_toggle">EN / ಕನ್ನಡ</string>
+    <string name="currency_symbol">₹</string>
+    <string name="quantity">ಪ್ರಮಾಣ: %d</string>
+</resources>

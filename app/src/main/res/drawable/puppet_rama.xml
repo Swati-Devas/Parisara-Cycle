@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  PLACEHOLDER DRAWABLES
+  ──────────────────────────────────────────────────────────────────────────────
+  These are simple vector placeholders. In production, replace each file with
+  an actual photograph or illustration of the leather puppet.
+
+  Files needed in res/drawable/:
+    puppet_rama.xml         (or .png/.jpg)
+    puppet_sita.xml
+    puppet_lakshmana.xml
+    puppet_hanuman.xml
+    puppet_ravana.xml
+    puppet_kumbhakarna.xml
+
+  Files needed in res/raw/:
+    audio_rama.mp3
+    audio_sita.mp3
+    audio_lakshmana.mp3
+    audio_hanuman.mp3
+    audio_ravana.mp3
+    audio_kumbhakarna.mp3
+    video_leather_selection.mp4
+    video_perforation.mp4
+    video_natural_dyes.mp4
+
+  Steps to add real images:
+  1. Copy your .png or .jpg image into app/src/main/res/drawable/
+  2. Name it exactly as above (e.g. puppet_rama.png)
+  3. Android will automatically pick it up — no code change needed.
+
+  Steps to add real audio/video:
+  1. Copy .mp3 files into app/src/main/res/raw/
+  2. Copy .mp4 files into app/src/main/res/raw/
+  3. File names must match exactly as listed above.
+-->
+
+<!-- puppet_rama.xml — placeholder amber silhouette -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="300dp"
+    android:viewportWidth="200"
+    android:viewportHeight="300">
+
+    <!-- Background -->
+    <path android:fillColor="#2A2424" android:pathData="M0,0 L200,0 L200,300 L0,300 Z"/>
+
+    <!-- Body silhouette (Rama with bow) -->
+    <path
+        android:fillColor="#FFBF69"
+        android:pathData="
+        M100,30 A20,20 0 1,1 100,70 A20,20 0 1,1 100,30 Z
+        M80,75 L120,75 L130,160 L70,160 Z
+        M70,160 L50,240 L70,242 L90,170 Z
+        M130,160 L150,240 L130,242 L110,170 Z
+        M60,90 L30,130 L35,135 L68,100 Z
+        M140,90 L170,130 L165,135 L132,100 Z
+        "/>
+
+    <!-- Bow -->
+    <path
+        android:strokeColor="#FFBF69"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"
+        android:pathData="M25,110 Q10,150 25,190"/>
+    <path android:strokeColor="#FFBF69" android:strokeWidth="1.5"
+        android:pathData="M25,110 L25,190"/>
+
+    <!-- Label -->
+    <path android:fillColor="#FFBF69"
+        android:pathData="M60,270 L140,270 L140,285 L60,285 Z"/>
+</vector>
