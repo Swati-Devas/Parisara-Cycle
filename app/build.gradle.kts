@@ -6,11 +6,11 @@ plugins {
 }
 
 android {
-    namespace  = "com.mindmatrix.togalu_gombe"
+    namespace  = "com.mindmatrix.parisara_cycle"
     compileSdk = 34
 
     defaultConfig {
-        applicationId   = "com.mindmatrix.togalu_gombe"
+        applicationId   = "com.mindmatrix.parisara_cycle"
         minSdk          = 24
         targetSdk       = 34
         versionCode     = 1

@@ -1,8 +1,8 @@
-package com.mindmatrix.togalu_gombe.ui.liveassist
+package com.mindmatrix.parisara_cycle.ui.liveassist
 
 import androidx.lifecycle.*
-import com.mindmatrix.togalu_gombe.data.db.entities.Scene
-import com.mindmatrix.togalu_gombe.data.repository.SceneRepository
+import com.mindmatrix.parisara_cycle.data.db.entities.Scene
+import com.mindmatrix.parisara_cycle.data.repository.SceneRepository
 import kotlinx.coroutines.flow.*
 import kotlinx.coroutines.launch
 
@@ -55,8 +55,8 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.mindmatrix.togalu_gombe.data.db.entities.Scene
-import com.mindmatrix.togalu_gombe.data.repository.SceneRepository
+import com.mindmatrix.parisara_cycle.data.db.entities.Scene
+import com.mindmatrix.parisara_cycle.data.repository.SceneRepository
 
 // ── Play Selection Screen ─────────────────────────────────────────────────────
 @Composable

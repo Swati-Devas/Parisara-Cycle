@@ -1,4 +1,4 @@
-package com.mindmatrix.togalu_gombe.ui.gallery
+package com.mindmatrix.parisara_cycle.ui.gallery
 
 import android.content.Context
 import android.media.MediaPlayer
@@ -25,9 +25,9 @@ import androidx.lifecycle.*
 import androidx.lifecycle.viewmodel.compose.viewModel
 import coil.compose.AsyncImage
 import coil.request.ImageRequest
-import com.mindmatrix.togalu_gombe.data.db.entities.Puppet
-import com.mindmatrix.togalu_gombe.data.repository.CartRepository
-import com.mindmatrix.togalu_gombe.data.repository.PuppetRepository
+import com.mindmatrix.parisara_cycle.data.db.entities.Puppet
+import com.mindmatrix.parisara_cycle.data.repository.CartRepository
+import com.mindmatrix.parisara_cycle.data.repository.PuppetRepository
 import kotlinx.coroutines.flow.*
 
 // ── ViewModel ─────────────────────────────────────────────────────────────────

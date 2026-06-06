@@ -1,4 +1,4 @@
-package com.mindmatrix.togalu_gombe.data.db.entities
+package com.mindmatrix.parisara_cycle.data.db.entities
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey

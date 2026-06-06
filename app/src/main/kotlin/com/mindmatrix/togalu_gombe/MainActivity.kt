@@ -1,4 +1,4 @@
-package com.mindmatrix.togalu_gombe
+package com.mindmatrix.parisara_cycle
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -10,25 +10,25 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.navigation.compose.*
-import com.mindmatrix.togalu_gombe.navigation.*
-import com.mindmatrix.togalu_gombe.ui.theme.ToGaluGombeTheme
+import com.mindmatrix.parisara_cycle.navigation.*
+import com.mindmatrix.parisara_cycle.ui.theme.ParisaraCycleTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
-            ToGaluGombeTheme {
-                ToGaluApp()
+            ParisaraCycleTheme {
+                ParisaraCycleApp()
             }
         }
     }
 }
 
 @Composable
-fun ToGaluApp() {
+fun ParisaraCycleApp() {
     val navController = rememberNavController()
-    val app = (LocalContext.current.applicationContext as ToGaluApp)
+    val app = (LocalContext.current.applicationContext as ParisaraCycleApp)
     var isMuted by remember { mutableStateOf(false) }
 
     // Determine which route is currently active to show/hide the bottom bar

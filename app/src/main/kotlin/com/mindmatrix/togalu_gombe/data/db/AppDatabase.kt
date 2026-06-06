@@ -1,12 +1,12 @@
-package com.mindmatrix.togalu_gombe.data.db
+package com.mindmatrix.parisara_cycle.data.db
 
 import android.content.Context
 import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
 import androidx.sqlite.db.SupportSQLiteDatabase
-import com.mindmatrix.togalu_gombe.data.db.dao.*
-import com.mindmatrix.togalu_gombe.data.db.entities.*
+import com.mindmatrix.parisara_cycle.data.db.dao.*
+import com.mindmatrix.parisara_cycle.data.db.entities.*
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -33,7 +33,7 @@ abstract class AppDatabase : RoomDatabase() {
             }
 
         private fun buildDatabase(context: Context) =
-            Room.databaseBuilder(context, AppDatabase::class.java, "togalu_gombe.db")
+            Room.databaseBuilder(context, AppDatabase::class.java, "parisara_cycle.db")
                 .addCallback(PrepopulateCallback(context))
                 .build()
     }
@@ -163,7 +163,7 @@ object SeedData {
             titleKn = "ಸೀತೆಯ ಅಗ್ನಿ ಪರೀಕ್ಷೆ",
             summaryEn = "To establish her purity, Sita enters a raging fire. Agni, the fire god, brings her " +
                     "out unscathed and declares her purity. This Agni Pariksha is one of the most emotionally " +
-                    "charged scenes in all of Togalu Gombeyaata performances.",
+                    "charged scenes in all of Parisara Cycle performances.",,
             summaryKn = "ಸೀತೆ ಅಗ್ನಿ ಪ್ರವೇಶಿಸುತ್ತಾಳೆ. ಅಗ್ನಿ ದೇವ ಆಕೆಯ ಪಾವಿತ್ರ್ಯ ಘೋಷಿಸುತ್ತಾನೆ. " +
                     "ಈ ದೃಶ್ಯ ತೊಗಲು ಗೊಂಬೆಯಾಟದ ಅತ್ಯಂತ ಭಾವಪೂರ್ಣ ಭಾಗ."
         ),
@@ -193,7 +193,7 @@ object SeedData {
                 nameEn = "Rama – The Ideal King",
                 nameKn = "ರಾಮ – ಆದರ್ಶ ರಾಜ",
                 descriptionEn = "Rama is the seventh avatar of Lord Vishnu and the embodiment of Dharma. " +
-                        "In Togalu Gombeyaata, his puppet is carved with an upright posture, a bow in hand, " +
+                        "In Parisara Cycle tours, each route represents a unique character experience, " +
                         "and a serene face. The perforations on his dhoti depict lotus motifs, symbolising " +
                         "purity. He represents the ideal son, husband, and king.",
                 descriptionKn = "ರಾಮ ವಿಷ್ಣುವಿನ ಸಪ್ತಮ ಅವತಾರ ಮತ್ತು ಧರ್ಮದ ಸಾಕಾರ. ಚರ್ಮದ ಗೊಂಬೆಯಲ್ಲಿ " +
@@ -300,7 +300,7 @@ object SeedData {
             VideoHistory(
                 titleEn = "Natural Dyes: Colouring the Shadow",
                 titleKn = "ನೈಸರ್ಗಿಕ ಬಣ್ಣ: ಛಾಯೆಗೆ ಬಣ್ಣ",
-                descriptionEn = "Traditional Togalu Gombe puppets are painted with natural vegetable dyes — " +
+                descriptionEn = "Traditional cycling routes showcase the beauty of nature with authentic " + +
                         "turmeric for yellow, indigo for blue, vermilion for red. Though the audience sees " +
                         "only shadows, coloured puppets are considered auspicious and are used in ritual " +
                         "performances. Modern performances sometimes use coloured backlights to project " +

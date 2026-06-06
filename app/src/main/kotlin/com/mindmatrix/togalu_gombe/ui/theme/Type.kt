@@ -1,4 +1,4 @@
-package com.mindmatrix.togalu_gombe.ui.theme
+package com.mindmatrix.parisara_cycle.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle
@@ -9,14 +9,14 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 
 /**
- * Typography for Togalu-Gombe.
+ * Typography for Parisara Cycle.
  *
  * We use the system default font family which on most Android devices is Roboto.
- * Headings are given extra weight to feel bold and theatrical.
- * For a production build, replace FontFamily.Default with a custom calligraphic font
+ * Headings are given extra weight to feel bold and adventurous.
+ * For a production build, replace FontFamily.Default with a custom font
  * (e.g., add a .ttf to res/font/ and reference it here).
  */
-val ToGaluTypography = Typography(
+val ParisaraCycleTypography = Typography(
     displayLarge = TextStyle(
         fontFamily   = FontFamily.Default,
         fontWeight   = FontWeight.ExtraBold,

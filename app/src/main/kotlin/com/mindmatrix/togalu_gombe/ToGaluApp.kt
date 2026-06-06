@@ -1,14 +1,14 @@
-package com.mindmatrix.togalu_gombe
+package com.mindmatrix.parisara_cycle
 
 import android.app.Application
-import com.mindmatrix.togalu_gombe.data.db.AppDatabase
-import com.mindmatrix.togalu_gombe.data.repository.*
+import com.mindmatrix.parisara_cycle.data.db.AppDatabase
+import com.mindmatrix.parisara_cycle.data.repository.*
 
 /**
  * Application class — acts as a manual DI container.
  * All repositories are created here and accessed via the Activity / ViewModel.
  */
-class ToGaluApp : Application() {
+class ParisaraCycleApp : Application() {
 
     // Lazy database instance — created only when first accessed
     val database by lazy { AppDatabase.getInstance(this) }

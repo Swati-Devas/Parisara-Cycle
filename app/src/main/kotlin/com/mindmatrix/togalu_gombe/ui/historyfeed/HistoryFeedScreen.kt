@@ -1,4 +1,4 @@
-package com.mindmatrix.togalu_gombe.ui.historyfeed
+package com.mindmatrix.parisara_cycle.ui.historyfeed
 
 import android.view.ViewGroup
 import android.widget.FrameLayout
@@ -22,8 +22,8 @@ import androidx.media3.common.MediaItem
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.exoplayer.ExoPlayer
 import androidx.media3.ui.PlayerView
-import com.mindmatrix.togalu_gombe.data.db.entities.VideoHistory
-import com.mindmatrix.togalu_gombe.data.repository.VideoRepository
+import com.mindmatrix.parisara_cycle.data.db.entities.VideoHistory
+import com.mindmatrix.parisara_cycle.data.repository.VideoRepository
 
 // ── History Feed Screen ───────────────────────────────────────────────────────
 @OptIn(ExperimentalMaterial3Api::class)

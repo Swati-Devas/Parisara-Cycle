@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">ತೊಗಲು-ಗೊಂಬೆ</string>
-    <string name="app_tagline">ಛಾಯಾ ಕಲೆಯ ಡಿಜಿಟಲ್ ಸಂಗಾತಿ</string>
+    <string name="app_name">ಪರಿಸರ ಸೈಕಲ್</string>
+    <string name="app_tagline">ಪ್ರಕೃತಿಯ ಮಾধುರ್ಯ ಆವಿಷ್ಕರಿಸಿ</string>
 
     <string name="tab_live_assist">ನೇರ ಸಹಾಯ</string>
-    <string name="tab_gallery">ಗೊಂಬೆ ಗ್ಯಾಲರಿ</string>
-    <string name="tab_artist">ಕಲಾವಿದ ಸಂಪರ್ಕ</string>
-    <string name="tab_history">ಇತಿಹಾಸ ಫೀಡ್</string>
+    <string name="tab_gallery">ಮಾರ್ಗಗಳು</string>
+    <string name="tab_artist">ಸಮುದಾಯ</string>
+    <string name="tab_history">ಪ್ರಯಾಣ ದಾಖಲೆ</string>
 
-    <string name="splash_subtitle">ತೊಗಲು ಗೊಂಬೆಯಾಟ — ಕರ್ನಾಟಕದ ಪ್ರಾಚೀನ ಛಾಯಾ ಕಲೆ</string>
-    <string name="splash_loading">ರಂಗ ಸಜ್ಜುಗೊಳಿಸಲಾಗುತ್ತಿದೆ…</string>
+    <string name="splash_subtitle">ಸೈಕೇಲಿಂಗ್‌ನ ಮೂಲಕ ಪ್ರಕೃತಿಯ ಸೌಂದರ್ಯವನ್ನು ಆವಿಷ್ಕರಿಸಿ</string>
+    <string name="splash_loading">ನಿಮ್ಮ ಮಾರ್ಗವನ್ನು ಸಿದ್ಧಪಡಿಸಲಾಗುತ್ತಿದೆ…</string>
 
     <string name="live_assist_title">ನೇರ ಸಹಾಯ</string>
     <string name="select_play">ನಾಟಕ ಆಯ್ಕೆ ಮಾಡಿ</string>
@@ -22,34 +22,34 @@
     <string name="play_mahabharata">ಮಹಾಭಾರತ</string>
     <string name="play_vishnu_purana">ವಿಷ್ಣು ಪುರಾಣ</string>
 
-    <string name="gallery_title">ಗೊಂಬೆ ಗ್ಯಾಲರಿ</string>
-    <string name="symbolism">ಸಂಕೇತ ಮತ್ತು ಶಕ್ತಿಗಳು</string>
-    <string name="play_audio">ಹೆಸರು ಕೇಳಿ</string>
-    <string name="zoom_hint">ಹೆಚ್ಚು ನೋಡಲು ಪಿಂಚ್ ಮಾಡಿ</string>
+    <string name="gallery_title">ಮಾರ್ಗಗಳು</string>
+    <string name="symbolism">ಮಾರ್ಗ ವಿವರಗಳು ಮತ್ತು ಕಷ್ಟತೆ</string>
+    <string name="play_audio">ಮಾರ್ಗ ಮಾಹಿತಿ</string>
+    <string name="zoom_hint">ನಕ್ಷೆ ವಿವರಗಳನ್ನು ನೋಡಲು ಪಿಂಚ್ ಮಾಡಿ</string>
 
-    <string name="artist_title">ಕಲಾವಿದ ಸಂಪರ್ಕ</string>
-    <string name="book_workshop">ಕಾರ್ಯಾಗಾರ ಬುಕ್ ಮಾಡಿ</string>
-    <string name="buy_puppets">ಗೊಂಬೆ ಖರೀದಿ ಮಾಡಿ</string>
-    <string name="contact_artist">ಕಲಾವಿದರನ್ನು ಸಂಪರ್ಕಿಸಿ</string>
-    <string name="workshop_form_title">ಕಾರ್ಯಾಗಾರ ನೋಂದಣಿ</string>
+    <string name="artist_title">ಸಮುದಾಯ</string>
+    <string name="book_workshop">ರೈಡ್‌ಗೆ ಸೇರಿ</string>
+    <string name="buy_puppets">ಸೈಕೇಲಿಂಗ್ ಉಪಕರಣ ಖರೀದಿಸಿ</string>
+    <string name="contact_artist">ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ</string>
+    <string name="workshop_form_title">ರೈಡ್ ನೋಂದಣಿ</string>
     <string name="field_name">ನಿಮ್ಮ ಹೆಸರು</string>
     <string name="field_email">ಇಮೇಲ್ ವಿಳಾಸ</string>
     <string name="field_phone">ಫೋನ್ ಸಂಖ್ಯೆ</string>
     <string name="field_date">ಆದ್ಯತೆಯ ದಿನಾಂಕ (DD/MM/YYYY)</string>
-    <string name="submit_booking">ಬುಕಿಂಗ್ ದೃಢಪಡಿಸಿ</string>
-    <string name="booking_success">ಬುಕಿಂಗ್ ದೃಢಪಟ್ಟಿದೆ! ನಾವು ಶೀಘ್ರದಲ್ಲೇ ಸಂಪರ್ಕಿಸುತ್ತೇವೆ.</string>
+    <string name="submit_booking">ನೋಂದಣಿ ದೃಢಪಡಿಸಿ</string>
+    <string name="booking_success">ನೋಂದಣಿ ದೃಢಪಟ್ಟಿದೆ! ನಾವು ಶೀಘ್ರದಲ್ಲೇ ಸಂಪರ್ಕಿಸುತ್ತೇವೆ.</string>
     <string name="add_to_cart">ಕಾರ್ಟ್‌ಗೆ ಸೇರಿಸಿ</string>
     <string name="cart_title">ನಿಮ್ಮ ಕಾರ್ಟ್</string>
     <string name="checkout">ಪಾವತಿ ಮಾಡಿ</string>
     <string name="order_placed_title">ಆದೇಶ ದೃಢಪಟ್ಟಿದೆ!</string>
-    <string name="order_placed_msg">ಕಲೆಗೆ ನಿಮ್ಮ ಬೆಂಬಲಕ್ಕೆ ಧನ್ಯವಾದ. ನಿಮ್ಮ ಗೊಂಬೆಗಳು 7–10 ದಿನಗಳಲ್ಲಿ ರವಾನೆಯಾಗುತ್ತವೆ.</string>
+    <string name="order_placed_msg">ನಿಮ್ಮ ಖರೀದಿಗೆ ಧನ್ಯವಾದ. ನಿಮ್ಮ ಸೈಕೇಲಿಂಗ್ ಉಪಕರಣ 7–10 ದಿನಗಳಲ್ಲಿ ರವಾನೆಯಾಗುತ್ತವೆ.</string>
     <string name="total">ಒಟ್ಟು</string>
     <string name="empty_cart">ಕಾರ್ಟ್ ಖಾಲಿ ಇದೆ.</string>
     <string name="view_cart">ಕಾರ್ಟ್ ನೋಡಿ</string>
-    <string name="artist_email">artist@togalu-gombe.com</string>
-    <string name="contact_artist_subject">ವಿಚಾರಣೆ – ತೊಗಲು ಗೊಂಬೆಯಾಟ</string>
+    <string name="artist_email">info@parisara-cycle.com</string>
+    <string name="contact_artist_subject">ವಿಚಾರಣೆ – ಪರಿಸರ ಸೈಕಲ್</string>
 
-    <string name="history_title">ಇತಿಹಾಸ ಫೀಡ್</string>
+    <string name="history_title">ಪ್ರಯಾಣ ದಾಖಲೆ</string>
     <string name="tap_to_fullscreen">ಪೂರ್ಣ ಪರದೆಯಲ್ಲಿ ನೋಡಲು ತಟ್ಟಿ</string>
 
     <string name="back">ಹಿಂದೆ</string>

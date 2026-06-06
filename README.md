@@ -1,6 +1,6 @@
-# Togalu-Gombe 🎭
+# Parisara Cycle 🚴
 
-**Digital Companion for Togalu Gombeyaata — Karnataka's Ancient Shadow Puppetry**
+**Digital Companion for Cycling Tours and Nature Exploration**
 
 ---
 
@@ -8,10 +8,10 @@
 
 | Tab | Feature |
 |---|---|
-| 🎭 Live Assist | Select a play (Ramayana) and swipe through 12 scene-by-scene summaries in English + Kannada |
-| 🖼️ Puppet Gallery | Zoomable leather puppet images with symbolism descriptions |
-| 🤝 Artist Connect | Book workshops · Buy miniature puppets · Cart + checkout flow |
-| 📹 History Feed | ExoPlayer video clips showing how puppets are made |
+| 🗺️ Live Assist | Browse cycling routes by difficulty and explore route-by-route guides |
+| 🚴 Routes | View all cycling routes with difficulty levels and scenic highlights |
+| 👥 Community | Connect with other cyclists, book group rides, and shop cycling gear |
+| 📹 Journey Log | Watch videos of cycling routes and nature explorations |
 
 ---
 
@@ -20,7 +20,7 @@
 ### Step 1 — Open the Project
 1. Launch **Android Studio** (Electric Eel or newer recommended)
 2. Click **File → Open**
-3. Navigate to the `togalu-gombe/` folder and click **OK**
+3. Navigate to the `parisara/` folder and click **OK**
 4. Wait for Gradle to sync (this downloads all dependencies — takes 2–5 min first time)
 
 ### Step 2 — Check SDK Setup
@@ -79,42 +79,42 @@ Recommended size: 600×900 px. The app uses Coil for loading — any .png/.jpg w
 
 ## Testing the Success Criteria
 
-### ✅ Live Assist — Scene Swiping
+### ✅ Live Assist — Route Navigation
 1. Tap **Live Assist** tab
-2. Tap **Ramayana**
-3. You should see Scene 1 of 12 with a progress bar
-4. Tap **Next Scene** repeatedly — verify 12 scenes load with English + Kannada summaries
-5. Tap **Previous Scene** — verify navigation works both ways
+2. Select a cycling route from the list
+3. You should see route details with difficulty level and scenic highlights
+4. Tap **Next** repeatedly — verify all route information loads with English + Kannada text
+5. Tap **Previous** — verify navigation works both ways
 
-### ✅ Puppet Gallery — Zoom + Symbolism
-1. Tap **Puppet Gallery** tab
-2. You should see a 2-column grid of 6 puppet cards
-3. Tap any puppet — full-screen detail opens
-4. **Pinch to zoom** on the image — confirm zoom works up to 5x
-5. Scroll down to read symbolism in English and Kannada
-6. If audio file is present, tap **Hear Name** — audio plays
+### ✅ Routes — Browse & View Details
+1. Tap **Routes** tab
+2. You should see a 2-column grid of cycling routes
+3. Tap any route — full-screen detail opens with map preview
+4. **Pinch to zoom** on the map — confirm zoom works up to 5x
+5. Scroll down to read route details in English and Kannada
+6. If route info is available, tap **Route Info** — audio/text description plays
 
 ### ✅ Kannada UI
 1. Go to your phone's **Settings → Language → Add Kannada → Set as Primary**
 2. Re-open the app — all UI labels should switch to Kannada
 3. Scene summaries show Kannada text (ಸಾರಾಂಶ section)
 
-### ✅ Artist Connect — Workshop Booking
-1. Tap **Artist Connect** tab
-2. Tap **Book a Workshop**
-3. Fill all 4 fields and tap **Confirm Booking**
-4. A toast message confirms: "Booking confirmed!"
+### ✅ Community — Group Rides & Gear Shop
+1. Tap **Community** tab
+2. Tap **Join a Ride**
+3. Fill all 4 fields and tap **Confirm Registration**
+4. A toast message confirms: "Registration confirmed!"
 5. Data is stored in Room DB (verify with **App Inspection** in Android Studio)
 
-### ✅ Artist Connect — Cart & Purchase
-1. Tap **Browse Shop**
-2. Tap the cart icon (🛒) on any puppet
+### ✅ Community — Gear Shop & Purchase
+1. Tap **Shop Cycling Gear**
+2. Tap the cart icon (🛍️) on any item
 3. Tap **View Cart** — item appears with total price
 4. Tap **Checkout** — "Order Placed!" screen appears
 
-### ✅ History Feed — Video Playback
-1. Tap **History Feed** tab
-2. Three video cards load with English + Kannada titles
+### ✅ Journey Log — Video Playback
+1. Tap **Journey Log** tab
+2. Three cycling video cards load with English + Kannada titles
 3. If .mp4 files are present in res/raw/, tap the play button — video plays inline
 4. If no .mp4 files: placeholder is shown (no crash)
 
@@ -126,11 +126,11 @@ The entire app uses `#1E1A1A` background with `#FFBF69` gold accent. Verify on a
 ## Project Structure
 
 ```
-togalu-gombe/
+parisara/
 ├── app/src/main/
-│   ├── kotlin/com/mindmatrix/togalu_gombe/
+│   ├── kotlin/com/mindmatrix/parisara_cycle/
 │   │   ├── MainActivity.kt           ← Entry point + bottom nav
-│   │   ├── ToGaluApp.kt              ← Application class (DI container)
+│   │   ├── ParisaraCycleApp.kt       ← Application class (DI container)
 │   │   ├── data/
 │   │   │   ├── db/
 │   │   │   │   ├── AppDatabase.kt    ← Room DB + seed data (12 scenes, 6 puppets, 3 videos)

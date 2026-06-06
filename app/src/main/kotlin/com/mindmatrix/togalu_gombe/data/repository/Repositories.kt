@@ -1,7 +1,7 @@
-package com.mindmatrix.togalu_gombe.data.repository
+package com.mindmatrix.parisara_cycle.data.repository
 
-import com.mindmatrix.togalu_gombe.data.db.dao.*
-import com.mindmatrix.togalu_gombe.data.db.entities.*
+import com.mindmatrix.parisara_cycle.data.db.dao.*
+import com.mindmatrix.parisara_cycle.data.db.entities.*
 import kotlinx.coroutines.flow.Flow
 
 // ── SceneRepository ───────────────────────────────────────────────────────────

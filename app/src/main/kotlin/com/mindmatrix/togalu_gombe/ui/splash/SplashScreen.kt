@@ -1,4 +1,4 @@
-package com.mindmatrix.togalu_gombe.ui.splash
+package com.mindmatrix.parisara_cycle.ui.splash
 
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.background
@@ -64,7 +64,7 @@ fun SplashScreen(onFinished: () -> Unit) {
             Spacer(modifier = Modifier.height(24.dp))
 
             Text(
-                text      = "ತೊಗಲು-ಗೊಂಬೆ",
+                text      = "ಪರಿಸರ-ಸೈಕಲ್",
                 style     = MaterialTheme.typography.displayLarge,
                 color     = MaterialTheme.colorScheme.primary,
                 textAlign = TextAlign.Center,
@@ -74,7 +74,7 @@ fun SplashScreen(onFinished: () -> Unit) {
             Spacer(modifier = Modifier.height(8.dp))
 
             Text(
-                text      = "Togalu Gombeyaata",
+                text      = "Parisara Cycle",
                 style     = MaterialTheme.typography.headlineMedium,
                 color     = MaterialTheme.colorScheme.onSurface,
                 textAlign = TextAlign.Center,
@@ -84,7 +84,7 @@ fun SplashScreen(onFinished: () -> Unit) {
             Spacer(modifier = Modifier.height(12.dp))
 
             Text(
-                text      = "Karnataka's Ancient Shadow Puppetry",
+                text      = "Explore Nature on Two Wheels",
                 style     = MaterialTheme.typography.bodyMedium,
                 color     = MaterialTheme.colorScheme.onSurfaceVariant,
                 textAlign = TextAlign.Center,

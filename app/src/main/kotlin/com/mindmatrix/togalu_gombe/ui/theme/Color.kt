@@ -1,4 +1,4 @@
-package com.mindmatrix.togalu_gombe.ui.theme
+package com.mindmatrix.parisara_cycle.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

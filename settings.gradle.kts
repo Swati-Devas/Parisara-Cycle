@@ -13,5 +13,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Togalu-Gombe"
+rootProject.name = "Parisara Cycle"
 include(":app")

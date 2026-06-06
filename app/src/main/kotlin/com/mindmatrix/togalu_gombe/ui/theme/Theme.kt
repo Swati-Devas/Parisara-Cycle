@@ -1,10 +1,10 @@
-package com.mindmatrix.togalu_gombe.ui.theme
+package com.mindmatrix.parisara_cycle.ui.theme
 
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.runtime.Composable
 
-private val ToGaluDarkColorScheme = darkColorScheme(
+private val ParisaraCycleDarkColorScheme = darkColorScheme(
     primary          = AccentGold,
     onPrimary        = TextOnAccent,
     primaryContainer = AccentGoldDim,
@@ -22,10 +22,10 @@ private val ToGaluDarkColorScheme = darkColorScheme(
 )
 
 @Composable
-fun ToGaluGombeTheme(content: @Composable () -> Unit) {
+fun ParisaraCycleTheme(content: @Composable () -> Unit) {
     MaterialTheme(
-        colorScheme = ToGaluDarkColorScheme,
-        typography  = ToGaluTypography,
+        colorScheme = ParisaraCycleDarkColorScheme,
+        typography  = ParisaraCycleTypography,
         content     = content
     )
 }

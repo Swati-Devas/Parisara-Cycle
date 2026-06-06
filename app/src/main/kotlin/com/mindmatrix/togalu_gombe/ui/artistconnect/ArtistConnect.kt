@@ -1,4 +1,4 @@
-package com.mindmatrix.togalu_gombe.ui.artistconnect
+package com.mindmatrix.parisara_cycle.ui.artistconnect
 
 import android.content.Intent
 import android.net.Uri
@@ -20,8 +20,8 @@ import androidx.lifecycle.*
 import androidx.lifecycle.viewmodel.compose.viewModel
 import coil.compose.AsyncImage
 import coil.request.ImageRequest
-import com.mindmatrix.togalu_gombe.data.db.entities.*
-import com.mindmatrix.togalu_gombe.data.repository.*
+import com.mindmatrix.parisara_cycle.data.db.entities.*
+import com.mindmatrix.parisara_cycle.data.repository.*
 import kotlinx.coroutines.flow.*
 import kotlinx.coroutines.launch
 
@@ -135,9 +135,9 @@ fun ArtistConnectScreen(
 
             // Buy Puppets card
             ArtistActionCard(
-                emoji     = "🎭",
-                title     = "Buy Miniature Puppets",
-                subtitle  = "Hand-crafted, authentic Togalu Gombe puppets shipped to your door",
+                emoji     = "\uD83D\uDEB2",
+                title     = "Buy Cycling Gear",
+                subtitle  = "High-quality cycling gear and accessories shipped to your door",
                 buttonText = "Browse Shop",
                 onClick   = onBuyPuppets
             )
@@ -147,13 +147,13 @@ fun ArtistConnectScreen(
             // Contact Artist
             ArtistActionCard(
                 emoji     = "✉️",
-                title     = "Contact Artist Directly",
-                subtitle  = "Send an inquiry to artist@togalu-gombe.com",
+                title     = "Contact Us Directly",
+                subtitle  = "Send an inquiry to info@parisara-cycle.com",
                 buttonText = "Open Email",
                 onClick   = {
                     val intent = Intent(Intent.ACTION_SENDTO).apply {
-                        data    = Uri.parse("mailto:artist@togalu-gombe.com")
-                        putExtra(Intent.EXTRA_SUBJECT, "Inquiry – Togalu Gombeyaata")
+                        data    = Uri.parse("mailto:info@parisara-cycle.com")
+                        putExtra(Intent.EXTRA_SUBJECT, "Inquiry – Parisara Cycle")
                     }
                     context.startActivity(Intent.createChooser(intent, "Send Email"))
                 }

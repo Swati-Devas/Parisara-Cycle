@@ -1,4 +1,4 @@
-package com.mindmatrix.togalu_gombe.navigation
+package com.mindmatrix.parisara_cycle.navigation
 
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.*

@@ -1,4 +1,4 @@
-package com.mindmatrix.togalu_gombe.navigation
+package com.mindmatrix.parisara_cycle.navigation
 
 import androidx.compose.runtime.Composable
 import androidx.navigation.NavHostController
@@ -6,17 +6,17 @@ import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.navArgument
-import com.mindmatrix.togalu_gombe.ToGaluApp
-import com.mindmatrix.togalu_gombe.ui.artistconnect.*
-import com.mindmatrix.togalu_gombe.ui.gallery.*
-import com.mindmatrix.togalu_gombe.ui.historyfeed.HistoryFeedScreen
-import com.mindmatrix.togalu_gombe.ui.liveassist.*
-import com.mindmatrix.togalu_gombe.ui.splash.SplashScreen
+import com.mindmatrix.parisara_cycle.ParisaraCycleApp
+import com.mindmatrix.parisara_cycle.ui.artistconnect.*
+import com.mindmatrix.parisara_cycle.ui.gallery.*
+import com.mindmatrix.parisara_cycle.ui.historyfeed.HistoryFeedScreen
+import com.mindmatrix.parisara_cycle.ui.liveassist.*
+import com.mindmatrix.parisara_cycle.ui.splash.SplashScreen
 
 @Composable
 fun NavGraph(
     navController : NavHostController,
-    app           : ToGaluApp,
+    app           : ParisaraCycleApp,
     isMuted       : Boolean,
     onToggleMute  : () -> Unit
 ) {
