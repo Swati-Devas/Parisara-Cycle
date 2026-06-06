@@ -33,21 +33,19 @@ The app needs files in `app/src/main/res/raw/` to work fully.
 
 **Audio files** (name them exactly):
 ```
-audio_rama.mp3
-audio_sita.mp3
-audio_lakshmana.mp3
-audio_hanuman.mp3
-audio_ravana.mp3
-audio_kumbhakarna.mp3
+route_intro.mp3
+route_guide_1.mp3
+route_guide_2.mp3
+route_guide_3.mp3
 ```
 > Tip: Use any short .mp3 audio clip as a placeholder. Even a 1-second silence works.
-> Free tool: https://ttsmp3.com — type the character name, download as MP3.
+> Free tool: https://ttsmp3.com — generate cycling route audio clips.
 
 **Video files**:
 ```
-video_leather_selection.mp4
-video_perforation.mp4
-video_natural_dyes.mp4
+cycling_route_1.mp4
+cycling_route_2.mp4
+cycling_route_3.mp4
 ```
 > Tip: Use any short .mp4 (30–60 sec). Sample videos from Android sample projects work fine.
 > The app will show a placeholder card if the file is missing — it will not crash.
@@ -57,15 +55,15 @@ video_natural_dyes.mp4
 2. Resource type: `raw` → click OK
 3. Drag and drop your .mp3 / .mp4 files into the `raw` folder
 
-### Step 4 — Add Real Puppet Images (Optional)
-Replace the placeholder vector drawables in `res/drawable/` with real photos:
+### Step 4 — Add Route Map Images (Optional)
+Replace the placeholder vector drawables in `res/drawable/` with cycling route maps:
 ```
-puppet_rama.png
-puppet_sita.png
-puppet_lakshmana.png
-puppet_hanuman.png
-puppet_ravana.png
-puppet_kumbhakarna.png
+route_urban_cycling.png
+route_mountain_trails.png
+route_scenic_countryside.png
+route_beach_coast.png
+route_forest_paths.png
+route_hill_climbs.png
 ```
 Recommended size: 600×900 px. The app uses Coil for loading — any .png/.jpg works.
 
@@ -97,7 +95,7 @@ Recommended size: 600×900 px. The app uses Coil for loading — any .png/.jpg w
 ### ✅ Kannada UI
 1. Go to your phone's **Settings → Language → Add Kannada → Set as Primary**
 2. Re-open the app — all UI labels should switch to Kannada
-3. Scene summaries show Kannada text (ಸಾರಾಂಶ section)
+3. Route details and descriptions show Kannada text (ನೃವುನ ವಿವರಣೆ)
 
 ### ✅ Community — Group Rides & Gear Shop
 1. Tap **Community** tab
@@ -133,9 +131,9 @@ parisara/
 │   │   ├── ParisaraCycleApp.kt       ← Application class (DI container)
 │   │   ├── data/
 │   │   │   ├── db/
-│   │   │   │   ├── AppDatabase.kt    ← Room DB + seed data (12 scenes, 6 puppets, 3 videos)
+│   │   │   │   │   ├── AppDatabase.kt    ← Room DB + seed data (routes, gear items, videos)
 │   │   │   │   ├── dao/Daos.kt       ← All 5 DAOs
-│   │   │   │   └── entities/Entities.kt ← Scene, Puppet, WorkshopBooking, CartItem, VideoHistory
+│   │   │   │   │   └── entities/Entities.kt ← Route, GearItem, GroupRide, CartItem, VideoHistory
 │   │   │   └── repository/Repositories.kt ← 5 repositories
 │   │   ├── navigation/
 │   │   │   ├── Screen.kt             ← All routes
@@ -150,7 +148,7 @@ parisara/
 │   └── res/
 │       ├── values/strings.xml        ← English strings
 │       ├── values-kn/strings.xml     ← Kannada strings
-│       ├── drawable/                 ← Puppet placeholder vectors + launcher icon
+│       ├── drawable/                 ← Route maps + launcher icon
 │       └── raw/                      ← Add .mp3 and .mp4 files here
 ├── build.gradle.kts
 ├── settings.gradle.kts
@@ -174,10 +172,10 @@ parisara/
 
 ## Known Limitations & Phase 2 Ideas
 
-- Audio playback uses raw resource IDs — replace with actual recordings of character names
-- The `PuppetShopScreen` passes repos directly to avoid Hilt for simplicity — refactor to Hilt in production
-- Buddy/language switcher toggle is scaffolded in nav bar — connect to `LocalConfiguration` in Phase 2
-- Mahabharata and Vishnu Purana scenes show "Coming soon" — add scene data in `SeedData.scenes()`
+- Audio playback uses raw resource IDs — replace with actual cycling route narration audio
+- The `GearShopScreen` passes repos directly to avoid Hilt for simplicity — refactor to Hilt in production
+- Language switcher toggle is scaffolded in nav bar — connect to `LocalConfiguration` in Phase 2
+- Additional cycling routes can be added in `SeedData.routes()`
 
 ---
 
